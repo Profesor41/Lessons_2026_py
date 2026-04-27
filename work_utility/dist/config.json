@@ -1,0 +1,10 @@
+{
+"mode_1": [
+    "C:\\\\Path\\\\To\\\\WorkApp1.exe",
+    "C:\\\\Path\\\\To\\\\WorkApp2.lnk"
+],
+"mode_2": [
+    "C:\\\\Path\\\\To\\\\TestTool.exe",
+    "C:\\\\Path\\\\To\\\\Browser.lnk"
+]
+}
